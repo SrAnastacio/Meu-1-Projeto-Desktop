@@ -1,0 +1,15 @@
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\bin\Debug\net8.0\SenacStore.Application.deps.json
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\bin\Debug\net8.0\SenacStore.Application.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\bin\Debug\net8.0\SenacStore.Application.pdb
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\bin\Debug\net8.0\SenacStore.Domain.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\bin\Debug\net8.0\SenacStore.Domain.pdb
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\obj\Debug\net8.0\SenacStore.Application.csproj.AssemblyReference.cache
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\obj\Debug\net8.0\SenacStore.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\obj\Debug\net8.0\SenacStore.Application.AssemblyInfoInputs.cache
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\obj\Debug\net8.0\SenacStore.Application.AssemblyInfo.cs
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\obj\Debug\net8.0\SenacStore.Application.csproj.CoreCompileInputs.cache
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\obj\Debug\net8.0\SenacSto.770C2C59.Up2Date
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\obj\Debug\net8.0\SenacStore.Application.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\obj\Debug\net8.0\refint\SenacStore.Application.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\obj\Debug\net8.0\SenacStore.Application.pdb
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Application\obj\Debug\net8.0\ref\SenacStore.Application.dll

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "S0g+VAcxcvk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jonas.fapinheiro\\source\\repos\\SenacStore\\SenacStore.Application\\SenacStore.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jonas.fapinheiro\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.304\\microsoft.net.sdk.compilers.toolset.9.0.304.nupkg.sha512",
+    "C:\\Users\\jonas.fapinheiro\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.19\\microsoft.windowsdesktop.app.ref.8.0.19.nupkg.sha512",
+    "C:\\Users\\jonas.fapinheiro\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.19\\microsoft.netcore.app.ref.8.0.19.nupkg.sha512",
+    "C:\\Users\\jonas.fapinheiro\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.19\\microsoft.aspnetcore.app.ref.8.0.19.nupkg.sha512"
+  ],
+  "logs": []
+}

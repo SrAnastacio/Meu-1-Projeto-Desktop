@@ -1,0 +1,11 @@
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\bin\Debug\net8.0\SenacStore.Domain.deps.json
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\bin\Debug\net8.0\SenacStore.Domain.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\bin\Debug\net8.0\SenacStore.Domain.pdb
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\obj\Debug\net8.0\SenacStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\obj\Debug\net8.0\SenacStore.Domain.AssemblyInfoInputs.cache
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\obj\Debug\net8.0\SenacStore.Domain.AssemblyInfo.cs
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\obj\Debug\net8.0\SenacStore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\obj\Debug\net8.0\SenacStore.Domain.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\obj\Debug\net8.0\refint\SenacStore.Domain.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\obj\Debug\net8.0\SenacStore.Domain.pdb
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Domain\obj\Debug\net8.0\ref\SenacStore.Domain.dll

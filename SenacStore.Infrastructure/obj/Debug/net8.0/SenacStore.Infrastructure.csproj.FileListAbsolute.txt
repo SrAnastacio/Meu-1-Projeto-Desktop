@@ -1,0 +1,17 @@
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\bin\Debug\net8.0\SenacStore.Infrastructure.deps.json
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\bin\Debug\net8.0\SenacStore.Infrastructure.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\bin\Debug\net8.0\SenacStore.Infrastructure.pdb
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\bin\Debug\net8.0\SenacStore.Domain.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\bin\Debug\net8.0\SenacStore.Domain.pdb
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\obj\Debug\net8.0\SenacStore.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\obj\Debug\net8.0\SenacStore.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\obj\Debug\net8.0\SenacStore.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\obj\Debug\net8.0\SenacStore.Infrastructure.AssemblyInfo.cs
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\obj\Debug\net8.0\SenacStore.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\obj\Debug\net8.0\SenacSto.16D63ECD.Up2Date
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\obj\Debug\net8.0\SenacStore.Infrastructure.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\obj\Debug\net8.0\refint\SenacStore.Infrastructure.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\obj\Debug\net8.0\SenacStore.Infrastructure.pdb
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\obj\Debug\net8.0\ref\SenacStore.Infrastructure.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\bin\Debug\net8.0\SenacStore.Application.dll
+C:\Users\jonas.fapinheiro\source\repos\SenacStore\SenacStore.Infrastructure\bin\Debug\net8.0\SenacStore.Application.pdb
